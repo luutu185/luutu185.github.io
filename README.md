@@ -7,11 +7,10 @@ Personal portfolio website of **TuLV**, a DevSecOps Engineer.
 
 ## Tech stack
 
-Static site built on top of the [iPortfolio](https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/) Bootstrap template by [BootstrapMade](https://bootstrapmade.com/) (see [`Readme.txt`](./Readme.txt) and [`changelog.txt`](./changelog.txt) for template licensing/version info), customized with:
+Static site built on top of the [iPortfolio](https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/) Bootstrap template by [BootstrapMade](https://bootstrapmade.com/) (licensed under the [BootstrapMade license](https://bootstrapmade.com/license/)), customized with:
 
 - HTML5, CSS3 (Bootstrap 4)
-- Vendor libraries in [`assets/vendor`](./assets/vendor) (AOS, Typed.js, Owl Carousel, Isotope, Venobox, etc.)
-- Contact form backend in [`forms/contact.php`](./forms/contact.php)
+- Vendor libraries in [`assets/vendor`](./assets/vendor) (AOS, Typed.js, jQuery, Waypoints, CounterUp)
 
 ## Local preview
 
